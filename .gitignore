@@ -1,0 +1,23 @@
+# Python bytecode/cache
+*.pyc
+*.pyo
+*.pyd
+*.pdf
+*.log
+*.pid
+__pycache__/
+tests/
+output/
+docs/
+
+# Explicitly ignore cache under script
+script/__pycache__/
+script/**/__pycache__/
+
+benchmark/
+mem/LightRAG/
+# Ignore subdirectories under script/ but allow files directly in script/
+script/srun_smoke_test.sh
+script/*/
+
+openclawnaiverag.json

@@ -1,0 +1,7 @@
+{
+  "rag_type": "lightrag",
+  "rag_topk": 10,
+  "rag_base": "/mnt/petrelfs/leihaodong/Project/MemCoT-JQ/memory/rag_storage",
+  "benchmark": "locomo",
+  "conversation_base": "/mnt/petrelfs/leihaodong/Project/MemCoT-JQ/benchmark/locomo/data/con"
+}
